@@ -10,5 +10,5 @@ submitForm.addEventListener("submit", (event) => {
     const waveType = formData.get("wavetype");
     const playDuration = formData.get("playduration");
 
-    window.location.href = `http://150.25.25.200:2525/?waveLength=${waveLength}&waveType=${waveType}&playDuration=${playDuration}`
+    window.location.href = `http://192.168.1.24:6633/?waveLength=${waveLength}&waveType=${waveType}&playDuration=${playDuration}`
 })
